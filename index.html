@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Автомастерская — диагностика, ремонт двигателя, ходовой, шиномонтаж. Запись по телефону." />
+  <title>АвтоСервис Профи — ремонт и обслуживание автомобилей</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__mark">AS</span>
+        <span class="logo__text">АвтоСервис <strong>Профи</strong></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#services">Услуги</a>
+        <a href="#about">О нас</a>
+        <a href="#gallery">Работы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a href="tel:+78001234567" class="header__phone">8 (800) 123-45-67</a>
+      <button type="button" class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__bg"></div>
+      <div class="container hero__content">
+        <p class="hero__tag">Работаем с 2009 года</p>
+        <h1 class="hero__title">Ремонт автомобилей <span>без очередей и сюрпризов</span></h1>
+        <p class="hero__lead">Диагностика на современном оборудовании, гарантия на работы и запчасти. Честные сметы до начала ремонта.</p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary">Записаться</a>
+          <a href="#services" class="btn btn--ghost">Смотреть услуги</a>
+        </div>
+        <ul class="hero__stats">
+          <li><strong>15+</strong> лет на рынке</li>
+          <li><strong>12 000+</strong> довольных клиентов</li>
+          <li><strong>24 мес</strong> гарантия</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title">Услуги</h2>
+          <p class="section__subtitle">Полный цикл обслуживания легковых и коммерческих авто</p>
+        </header>
+        <div class="grid grid--services">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">⚙</div>
+            <h3 class="card__title">Диагностика</h3>
+            <p class="card__text">Компьютерная диагностика двигателя, ABS, SRS, электрики. Поиск неисправностей до ремонта.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🔧</div>
+            <h3 class="card__title">Двигатель и КПП</h3>
+            <p class="card__text">Капремонт и текущий ремонт, замена ГРМ, сцепления, работа с АКПП и вариаторами.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🛞</div>
+            <h3 class="card__title">Ходовая часть</h3>
+            <p class="card__text">Подвеска, рулевое, тормоза, ступицы, сход-развал на стенде Hunter.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🔋</div>
+            <h3 class="card__title">Электрика</h3>
+            <p class="card__text">Автосвет, генераторы, стартеры, проводка, установка сигнализаций и мультимедиа.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">❄</div>
+            <h3 class="card__title">Кондиционер</h3>
+            <p class="card__text">Заправка и ремонт климат-систем, замена радиаторов, устранение утечек фреона.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">⭕</div>
+            <h3 class="card__title">Шиномонтаж</h3>
+            <p class="card__text">Балансировка, ремонт проколов, сезонная смена резины, хранение колёс.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__visual">
+          <div class="about__panel">
+            <p class="about__quote">«Делаем так, как сделали бы для своей машины»</p>
+            <p class="about__author">— команда мастерской</p>
+          </div>
+        </div>
+        <div class="about__text">
+          <header class="section__head section__head--left">
+            <h2 class="section__title">Почему мы</h2>
+            <p class="section__subtitle">Прозрачность и опыт — основа нашей работы</p>
+          </header>
+          <ul class="checklist">
+            <li>Собственная складская база оригинальных и проверенных аналогов</li>
+            <li>Фото и видео отчёты по запросу на этапах ремонта</li>
+            <li>Бесплатная диагностика при согласии на ремонт</li>
+            <li>Удобная парковка и зона ожидания с Wi‑Fi и кофе</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title">Наши работы</h2>
+          <p class="section__subtitle">Примеры выполненных заказов</p>
+        </header>
+        <div class="slider" data-slider>
+          <button type="button" class="slider__btn slider__btn--prev" data-slider-prev aria-label="Предыдущий слайд"></button>
+          <div class="slider__viewport">
+            <div class="slider__track" data-slider-track>
+              <figure class="slide">
+                <div class="slide__img slide__img--1"></div>
+                <figcaption>Замена цепи ГРМ и фазорегуляторов</figcaption>
+              </figure>
+              <figure class="slide">
+                <div class="slide__img slide__img--2"></div>
+                <figcaption>Ремонт подвески и сход-развал</figcaption>
+              </figure>
+              <figure class="slide">
+                <div class="slide__img slide__img--3"></div>
+                <figcaption>Обслуживание тормозной системы</figcaption>
+              </figure>
+            </div>
+          </div>
+          <button type="button" class="slider__btn slider__btn--next" data-slider-next aria-label="Следующий слайд"></button>
+          <div class="slider__dots" data-slider-dots></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta" id="contact">
+      <div class="container cta__inner">
+        <div class="cta__info">
+          <h2 class="cta__title">Запишитесь на сервис</h2>
+          <p class="cta__text">Позвоните или оставьте заявку — перезвоним в течение 15 минут в рабочее время.</p>
+          <address class="contacts">
+            <p><strong>Адрес:</strong> г. Москва, ул. Примерная, д. 10, стр. 2</p>
+            <p><strong>Телефон:</strong> <a href="tel:+78001234567">8 (800) 123-45-67</a></p>
+            <p><strong>Режим:</strong> Пн–Сб 9:00–20:00, Вс 10:00–18:00</p>
+          </address>
+        </div>
+        <form class="form" id="contact-form">
+          <label class="form__field">
+            <span>Имя</span>
+            <input type="text" name="name" required placeholder="Как к вам обращаться" autocomplete="name" />
+          </label>
+          <label class="form__field">
+            <span>Телефон</span>
+            <input type="tel" name="phone" required placeholder="+7 (___) ___-__-__" autocomplete="tel" />
+          </label>
+          <label class="form__field">
+            <span>Автомобиль</span>
+            <input type="text" name="car" placeholder="Марка, модель, год" />
+          </label>
+          <label class="form__field form__field--full">
+            <span>Комментарий</span>
+            <textarea name="message" rows="3" placeholder="Что нужно сделать"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+          <p class="form__note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__brand">© АвтоСервис Профи, <span id="year"></span></p>
+      <p class="footer__meta">ИП Иванов И.И. · ИНН 000000000000</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
